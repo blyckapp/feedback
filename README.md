@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/blyck-logo.png" width="96" alt="Blyck"></p>
+
 # Blyck Feedback
 
 [English](#english) · [한국어](#한국어) · [日本語](#日本語) · [Español](#español) · [Deutsch](#deutsch) · [繁體中文](#繁體中文) · [简体中文](#简体中文)
