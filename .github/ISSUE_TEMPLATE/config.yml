@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "❓ Question / 질문 / 質問"
+    url: https://github.com/blyckapp/feedback/discussions/categories/q-a
+    about: "How do I…? / 어떻게 하나요? / 使い方の質問"
+  - name: "💡 Idea / 기능 제안 / 機能の提案"
+    url: https://github.com/blyckapp/feedback/discussions/categories/ideas
+    about: "Suggest a feature or improvement. / 기능·개선 제안 / 機能・改善の提案"
+  - name: "🔒 Private report / 비공개 신고 / 非公開の報告"
+    url: https://blyck.dev
+    about: "In Blyck: ? › Send feedback or a bug (logs stay private). Or email support@blyck.dev. / 앱 ? › 의견·오류 보내기 또는 support@blyck.dev / アプリの ? › ご意見・不具合を送る、または support@blyck.dev"
